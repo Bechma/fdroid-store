@@ -41,8 +41,9 @@ jobs:
 
       - name: Install fdroidserver and helper tools
         run: |
-          sudo apt-get update
-          sudo apt-get install -y aapt2 apksigner
+          LATEST_BUILD_TOOLS=$(find "$ANDROID_HOME/build-tools" -maxdepth 1 -mindepth 1 -type d | sort -V | tail -n 1)
+          echo "Using Android build-tools: $LATEST_BUILD_TOOLS"
+          echo "$LATEST_BUILD_TOOLS" >> "$GITHUB_PATH"
           python3 -m pip install --upgrade pip
           pip install fdroidserver "qrcode[pil]" Pillow
 
@@ -64,6 +65,7 @@ jobs:
           chmod 600 "$WORK/keystore.p12"
 
           cat > "$WORK/config.yml" <<EOF
+          sdk_path: "${ANDROID_HOME}"
           repo_url: "https://bechma.github.io/fdroid-store/repo"
           repo_name: "Bechma Store"
           repo_description: "Repositorio F-Droid personal de Bechma con versiones de producción y desarrollo."
