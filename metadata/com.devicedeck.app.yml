@@ -1,0 +1,17 @@
+Categories:
+  - System
+  - Connectivity
+License: Unknown
+AuthorName: Bechma
+WebSite: https://github.com/Bechma/DeviceDeck
+SourceCode: https://github.com/Bechma/DeviceDeck
+IssueTracker: https://github.com/Bechma/DeviceDeck/issues
+
+AutoName: DeviceDeck
+Name: DeviceDeck
+Summary: Enciende y gestiona equipos en tu red local con Wake-on-LAN, widget 1×1 y AppFunctions
+Description: |-
+  Aplicación Android nativa en Kotlin y Jetpack Compose para gestionar dispositivos
+  de red local y enviar peticiones Wake-on-LAN (paquetes mágicos UDP). Incluye un
+  botón widget 1×1 en la pantalla de inicio con Jetpack Glance e integración con
+  Android AppFunctions (MCP en dispositivo) para Gemini y agentes de IA autorizados.

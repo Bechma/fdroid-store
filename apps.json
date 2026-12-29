@@ -3,5 +3,10 @@
     "repo": "Bechma/aprendiendo-ruso",
     "includePrereleases": false,
     "maxReleasesPerChannel": 2
+  },
+  {
+    "repo": "Bechma/DeviceDeck",
+    "includePrereleases": false,
+    "maxReleasesPerChannel": 2
   }
 ]
