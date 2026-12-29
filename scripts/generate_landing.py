@@ -88,12 +88,9 @@ def main() -> int:
                 ver_name = manifest.get("versionName", "?")
                 ver_code = manifest.get("versionCode", "?")
                 apk_name = latest.get("file", {}).get("name", "")
-                is_dev = pkg_id.endswith(".dev")
-                badge_cls = "badge dev" if is_dev else "badge prod"
-                channel_label = "DEV" if is_dev else "PROD"
                 latest_html = (
-                    f"<span class='{badge_cls}'>{channel_label}</span> "
-                    f"<span class='ver'>v{html.escape(str(ver_name))} (build {html.escape(str(ver_code))})</span>"
+                    f"<span class='badge prod'>v{html.escape(str(ver_name))}</span> "
+                    f"<span class='ver'>(build {html.escape(str(ver_code))})</span>"
                 )
                 if apk_name:
                     href = "repo" + str(apk_name)
@@ -262,15 +259,15 @@ def main() -> int:
   <main>
     <header>
       <h1>Bechma Store</h1>
-      <p class="subtitle">Repositorio F-Droid personal con builds de producción y desarrollo.</p>
+      <p class="subtitle">Repositorio F-Droid personal de Bechma.</p>
     </header>
 
     <section class="card setup-grid">
       <div>
         <p style="margin-top:0">
-          Abre esta página desde tu Android con <strong>Droid-ify</strong> (o F-Droid / Neo Store) instalado y pulsa el botón, o escanea el código QR:
+          Abre esta página desde tu Android con <strong>F-Droid</strong>, <strong>F-Droid Basic</strong> o <strong>Droid-ify</strong> instalado y pulsa el botón, o escanea el código QR:
         </p>
-        <p><a class="btn" href="{html.escape(deep_link)}">Añadir a Droid-ify / F-Droid</a></p>
+        <p><a class="btn" href="{html.escape(deep_link)}">Añadir a F-Droid / Droid-ify</a></p>
         <div class="label">URL del repositorio</div>
         <code>{html.escape(repo_url)}</code>
         <div class="label">Huella SHA-256 (Fingerprint)</div>

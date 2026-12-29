@@ -68,7 +68,7 @@ jobs:
           sdk_path: "${ANDROID_HOME}"
           repo_url: "https://bechma.github.io/fdroid-store/repo"
           repo_name: "Bechma Store"
-          repo_description: "Repositorio F-Droid personal de Bechma con versiones de producción y desarrollo."
+          repo_description: "Repositorio F-Droid personal de Bechma con las versiones de sus proyectos Android."
           repo_icon: "repo_icon.png"
           archive_older: 0
           keystore: "keystore.p12"

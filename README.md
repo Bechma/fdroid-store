@@ -3,16 +3,16 @@
 Tienda F-Droid personal automatizada con **GitHub Actions** y publicada en **GitHub Pages**.
 
 - **Web / QR para añadir al móvil:** https://bechma.github.io/fdroid-store/
-- **URL del repositorio (Droid-ify / F-Droid):** `https://bechma.github.io/fdroid-store/repo`
+- **URL del repositorio (F-Droid / F-Droid Basic / Droid-ify):** `https://bechma.github.io/fdroid-store/repo`
 
 ## Cómo añadir un nuevo proyecto Android
 
-1. Configura tu nuevo repo para subir sus APKs firmados a **GitHub Releases** (estable para `prod`, pre-release para `dev`).
+1. Configura tu nuevo repo para subir sus APKs firmados a **GitHub Releases**.
 2. Añade el repositorio a [`apps.json`](apps.json):
    ```json
    {
      "repo": "Bechma/nuevo-proyecto",
-     "includePrereleases": true,
+     "includePrereleases": false,
      "maxReleasesPerChannel": 2
    }
    ```
