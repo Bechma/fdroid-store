@@ -1,0 +1,19 @@
+Categories:
+  - Reading
+  - Education
+  - Development
+License: MIT
+AuthorName: Bechma
+WebSite: https://github.com/Bechma/aprendiendo-ruso
+SourceCode: https://github.com/Bechma/aprendiendo-ruso
+IssueTracker: https://github.com/Bechma/aprendiendo-ruso/issues
+
+AutoName: Aprendiendo Ruso DEV
+Name: Aprendiendo Ruso DEV
+Summary: Versión de desarrollo de Aprendiendo Ruso (convive con prod)
+Description: |-
+  Compilación de desarrollo (canal DEV) de Aprendiendo Ruso.
+
+  Usa un identificador de paquete separado (com.bechma.aprendiendoruso.dev)
+  para poder instalarse junto a la versión estable en el mismo teléfono sin
+  perder datos ni sobrescribir producción.

@@ -1,0 +1,8 @@
+fdroid-work/
+public/
+*.jks
+*.p12
+*.keystore
+config.yml
+__pycache__/
+*.pyc

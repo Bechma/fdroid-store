@@ -1,0 +1,19 @@
+Categories:
+  - Reading
+  - Education
+License: MIT
+AuthorName: Bechma
+WebSite: https://github.com/Bechma/aprendiendo-ruso
+SourceCode: https://github.com/Bechma/aprendiendo-ruso
+IssueTracker: https://github.com/Bechma/aprendiendo-ruso/issues
+
+AutoName: Aprendiendo Ruso
+Name: Aprendiendo Ruso
+Summary: Aprende ruso desde cero con juegos, retos y fuentes verificadas
+Description: |-
+  Aplicación Android nativa diseñada para hispanohablantes que quieren aprender
+  ruso desde cero (A0 → A2) mediante juegos, retos progresivos, taller de escritura
+  cirílica (teclado ЙЦУКЕН integrado), práctica auditiva y pronunciación oral con
+  trazabilidad hacia fuentes lingüísticas abiertas y verificadas.
+
+  Canal de producción (estable).
