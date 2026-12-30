@@ -6,6 +6,7 @@
   },
   {
     "repo": "Bechma/DeviceDeck",
+    "applicationId": "com.bechma.devicedeck",
     "includePrereleases": false,
     "maxReleasesPerChannel": 2
   }
